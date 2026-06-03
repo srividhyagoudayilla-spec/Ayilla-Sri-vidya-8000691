@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Community Event Portal</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            Community Portal
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="help.html" target="_blank">Help</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+
+    <div class="hero-content">
+
+        <h1 id="mainHeader">
+            Welcome to the Local Community Event Portal
+        </h1>
+
+        <p class="hero-text">
+            Bringing residents together through cultural programs,
+            sports events, educational workshops, food festivals,
+            music nights, and community celebrations.
+        </p>
+
+        <div id="welcomeBanner">
+            Welcome Back Resident!
+        </div>
+
+        <p class="offer-text">
+            Special Offer:
+            <span style="color:red;font-weight:bold;">
+                Free Registration for the First 100 Participants!
+            </span>
+        </p>
+
+        <a href="#register" class="cta-button">
+            Register Now
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Events Section -->
+<main>
+
+    <section id="events">
+
+        <div class="section-title">
+            <h2>Upcoming Community Events</h2>
+            <p>
+                Explore exciting activities happening in your community.
+            </p>
+        </div>
+
+        <div class="event-grid">
+
+            <article class="eventCard">
+                <img src="MusicEvent.jpg"
+                    alt="Music Festival"
+                    title="Music Festival">
+
+                <h3>Music Festival</h3>
+
+                <p>
+                    Enjoy live performances by talented local artists.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+            <article class="eventCard">
+                <img src="FoodEvent.jpg"
+                    alt="Food Carnival"
+                    title="Food Carnival">
+
+                <h3>Food Carnival</h3>
+
+                <p>
+                    Taste delicious food from different cultures.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+            <article class="eventCard">
+                <img src="DanceEvent.jpg"
+                    alt="Dance Show"
+                    title="Dance Show">
+
+                <h3>Dance Show</h3>
+
+                <p>
+                    Experience energetic performances and competitions.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+            <article class="eventCard">
+                <img src="SportsEvent.jpg"
+                    alt="Sports Event"
+                    title="Sports Event">
+
+                <h3>Sports Meet</h3>
+
+                <p>
+                    Participate in exciting games and tournaments.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+            <article class="eventCard">
+                <img src="ArtExibition.jpg"
+                    alt="Art Exhibition"
+                    title="Art Exhibition">
+
+                <h3>Art Exhibition</h3>
+
+                <p>
+                    Discover inspiring artwork from local creators.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+            <article class="eventCard">
+                <img src="BookFair.jpg"
+                    alt="Book Fair"
+                    title="Book Fair">
+
+                <h3>Book Fair</h3>
+
+                <p>
+                    Explore books, authors, and reading activities.
+                </p>
+
+                <button class="registerBtn">
+                    Register
+                </button>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+
+        <div class="section-title">
+            <h2>Event Registration</h2>
+        </div>
+
+        <form id="registrationForm">
+
+            <input type="text"
+                name="name"
+                placeholder="Enter Full Name"
+                required
+                autofocus>
+
+            <input type="email"
+                name="email"
+                placeholder="Enter Email Address"
+                required>
+
+            <input type="text"
+                id="phone"
+                placeholder="Enter Phone Number">
+
+            <input type="date"
+                required>
+
+            <select id="eventType">
+                <option value="100">Music Festival</option>
+                <option value="150">Food Carnival</option>
+                <option value="200">Sports Meet</option>
+                <option value="180">Art Exhibition</option>
+            </select>
+
+            <p id="feeDisplay">Select an event to see the fee.</p>
+
+            <textarea id="feedbackText"
+                placeholder="Share your feedback">
+            </textarea>
+
+            <p class="char-counter">
+                Feedback Characters:
+                <span id="charCount">0</span>
+            </p>
+
+            <button type="submit" id="registerBtn">
+                Submit Registration
+            </button>
+
+            <button type="button" id="clearStorageBtn">
+                Clear Preferences
+            </button>
+
+            <output id="result"></output>
+
+        </form>
+
+    </section>
+
+    <!-- Promo Video -->
+    <section id="videoSection">
+
+        <div class="section-title">
+            <h2>Community Event Promo</h2>
+        </div>
+
+        <video controls width="100%" id="promoVideo">
+            <source src="./event.mp4" type="video/mp4">
+        </video>
+
+        <p id="videoMessage"></p>
+
+    </section>
+
+    <!-- News Bulletin -->
+    <section id="bulletin">
+
+        <div class="section-title">
+            <h2>Community Bulletin</h2>
+        </div>
+
+        <div class="news-columns">
+
+            Stay informed about upcoming workshops,
+            cultural programs, health camps, volunteer
+            opportunities, sports tournaments, educational
+            initiatives, and special community celebrations.
+            Residents are encouraged to participate actively
+            and contribute to building a stronger and more
+            connected neighborhood.
+
+        </div>
+
+    </section>
+
+    <!-- Location -->
+    <section id="location">
+
+        <div class="section-title">
+            <h2>Find Nearby Events</h2>
+        </div>
+
+        <button id="locationBtn">
+            Find Nearby Events
+        </button>
+
+        <p id="locationResult"></p>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <div class="section-title">
+            <h2>Contact Us</h2>
+        </div>
+
+        <p>Email: communityportal@gmail.com</p>
+        <p>Phone: +91 98765 43210</p>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+
+    <p>
+        © 2026 Local Community Event Portal |
+        Empowering Communities Through Engagement
+    </p>
+
+</footer>
+
+<!-- JavaScript -->
+<script src="main.js"></script>
+
+</body>
+
+</html>
